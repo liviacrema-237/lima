@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Produtos - Loja de Artigos Esportivos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho da página: apresenta o nome e o propósito da loja -->
+    <header>
+        <h1>Loja Esportiva Total</h1>
+        <p>Catálogo completo de artigos esportivos</p>
+
+        <!-- Menu com links internos: facilita a navegação entre as seções -->
+        <nav aria-label="Menu principal">
+            <a href="#inicio">Início</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#tabela">Tabela</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção inicial -->
+        <section id="inicio">
+            <h2>Bem-vindo ao nosso catálogo</h2>
+            <p>Encontre equipamentos esportivos organizados por categoria, modalidade e tipo de produto.</p>
+        </section>
+
+        <!-- Seção de listas: usa UL, OL, DL e listas aninhadas -->
+        <section id="categorias">
+            <h2>Categorias e subcategorias</h2>
+
+            <h3>Lista não numerada de categorias</h3>
+            <ul>
+                <li>Futebol
+                    <ul>
+                        <li>Bolas</li>
+                        <li>Chuteiras</li>
+                        <li>Camisas</li>
+                    </ul>
+                </li>
+                <li>Academia
+                    <ul>
+                        <li>Halteres</li>
+                        <li>Colchonetes</li>
+                        <li>Garrafas</li>
+                    </ul>
+                </li>
+                <li>Ciclismo
+                    <ul>
+                        <li>Capacetes</li>
+                        <li>Luvas</li>
+                        <li>Óculos</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3>Lista numerada de passos para escolher um produto</h3>
+            <ol>
+                <li>Escolha a modalidade esportiva.</li>
+                <li>Confira as características técnicas.</li>
+                <li>Verifique o preço e a disponibilidade.</li>
+                <li>Selecione o tamanho ou a quantidade desejada.</li>
+            </ol>
+
+            <h3>Lista de definição de termos esportivos</h3>
+            <dl>
+                <dt>Performance</dt>
+                <dd>Capacidade do produto de oferecer conforto e eficiência durante o esporte.</dd>
+
+                <dt>Disponibilidade</dt>
+                <dd>Indica se o produto está em estoque e pronto para entrega.</dd>
+
+                <dt>Equipamento</dt>
+                <dd>Objeto utilizado para praticar uma atividade esportiva com segurança.</dd>
+            </dl>
+        </section>
+
+        <!-- Destaque visual composto por uma tabela pequena e encadeada -->
+        <section id="produtos">
+            <h2>Produtos em destaque</h2>
+
+            <table class="tabela-destaque" width="100%" cellpadding="10" cellspacing="2" border="1">
+                <thead>
+                    <tr>
+                        <th width="35%" height="50" align="left" valign="middle" colspan="2">Produto em Destaque</th>
+                        <th width="65%" align="center" valign="middle">Informações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="2" align="center" valign="middle">
+                            <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=300&amp;auto=format&amp;fit=crop" alt="Bola de futebol profissional" width="180" height="180">
+                        </td>
+                        <td align="left" valign="middle"><strong>Bola de Futebol</strong></td>
+                        <td align="left" valign="middle">Bola tamanho 5, revestimento resistente e ótima precisão.</td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="middle"><strong>Preço</strong></td>
+                        <td align="left" valign="middle">R$ 149,90 — Em estoque</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Tabela principal com cabeçalho, corpo e rodapé -->
+        <section id="tabela">
+            <h2>Características técnicas dos produtos</h2>
+
+            <table class="tabela-produtos" width="100%" cellpadding="8" cellspacing="0" border="1">
+                <caption>Catálogo geral com preço, descrição e disponibilidade</caption>
+                <thead>
+                    <tr>
+                        <th width="18%" height="55" align="center" valign="middle">Produto</th>
+                        <th width="13%" align="center" valign="middle">Preço</th>
+                        <th width="42%" align="left" valign="middle">Descrição</th>
+                        <th width="17%" align="center" valign="middle">Disponibilidade</th>
+                        <th width="10%" align="center" valign="middle">Tipo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td align="left" valign="middle">Bola de Futebol</td>
+                        <td align="center" valign="middle">R$ 149,90</td>
+                        <td align="left" valign="middle">Tamanho 5, indicada para jogos e treinamentos.</td>
+                        <td class="disponivel" align="center" valign="middle">Em estoque</td>
+                        <td align="center" valign="middle">Futebol</td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="middle">Chuteira Society</td>
+                        <td align="center" valign="middle">R$ 229,90</td>
+                        <td align="left" valign="middle">Cabedal leve e sola aderente para gramado sintético.</td>
+                        <td class="disponivel" align="center" valign="middle">Em estoque</td>
+                        <td rowspan="2" align="center" valign="middle">Calçados</td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="middle">Tênis de Corrida</td>
+                        <td align="center" valign="middle">R$ 319,90</td>
+                        <td align="left" valign="middle">Amortecimento confortável e suporte para corrida.</td>
+                        <td class="limitada" align="center" valign="middle">Últimas unidades</td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="middle">Halter 10 kg</td>
+                        <td align="center" valign="middle">R$ 89,90</td>
+                        <td align="left" valign="middle">Revestimento emborrachado e pegada ergonômica.</td>
+                        <td class="disponivel" align="center" valign="middle">Em estoque</td>
+                        <td align="center" valign="middle">Academia</td>
+                    </tr>
+                    <tr>
+                        <td align="left" valign="middle">Capacete Ciclismo</td>
+                        <td align="center" valign="middle">R$ 199,90</td>
+                        <td align="left" valign="middle">Estrutura leve, ventilada e sistema ajustável.</td>
+                        <td class="indisponivel" align="center" valign="middle">Indisponível</td>
+                        <td align="center" valign="middle">Ciclismo</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="2" align="left" valign="middle">Total de produtos apresentados</th>
+                        <td colspan="3" align="right" valign="middle"><strong>5 produtos</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <!-- Atributos HTML e CSS usados: width define larguras, align controla
+                 alinhamento horizontal, valign controla alinhamento vertical,
+                 cellpadding adiciona espaço interno e cellspacing separa células.
+                 Colspan mescla colunas e rowspan mescla linhas. -->
+        </section>
+
+        <!-- Tabela encadeada para organizar modalidades e grupos de produtos -->
+        <section>
+            <h2>Organização das modalidades</h2>
+            <table class="tabela-encadeada" width="100%" cellpadding="8" cellspacing="2" border="1">
+                <thead>
+                    <tr>
+                        <th align="center" valign="middle" colspan="3">Grupos do catálogo esportivo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td align="center" valign="middle"><strong>Esportes coletivos</strong></td>
+                        <td align="center" valign="middle"><strong>Fitness</strong></td>
+                        <td align="center" valign="middle"><strong>Ar livre</strong></td>
+                    </tr>
+                    <tr>
+                        <td align="center" valign="middle">
+                            <table width="100%" cellpadding="5" cellspacing="0" border="1">
+                                <tr><th>Futebol</th></tr>
+                                <tr><td>Bola e camisa</td></tr>
+                                <tr><td>Chuteira</td></tr>
+                            </table>
+                        </td>
+                        <td align="center" valign="middle">
+                            <table width="100%" cellpadding="5" cellspacing="0" border="1">
+                                <tr><th>Academia</th></tr>
+                                <tr><td>Halter</td></tr>
+                                <tr><td>Colchonete</td></tr>
+                            </table>
+                        </td>
+                        <td align="center" valign="middle">
+                            <table width="100%" cellpadding="5" cellspacing="0" border="1">
+                                <tr><th>Ciclismo</th></tr>
+                                <tr><td>Capacete</td></tr>
+                                <tr><td>Luvas</td></tr>
+                            </table>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer>
+        <p>Loja Esportiva Total — Catálogo de artigos esportivos</p>
+    </footer>
+</body>
+</html>
